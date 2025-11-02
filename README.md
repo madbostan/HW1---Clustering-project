@@ -33,7 +33,7 @@
 
 ### Онлайн-версия 
 
-Можно посмотреть готовое приложение по ссылке: madbostanclusterhw1.streamlit.app
+Можно посмотреть готовое приложение по ссылке: [madbostanclusterhw1.streamlit.app](https://madbostanclusterhw1.streamlit.app/)
 
 ---
 
